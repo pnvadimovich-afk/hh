@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /php/
+Disallow: /config/
+
+Sitemap: https://hirelax.ru/sitemap.xml
+
+# Yandex Direct
+User-agent: YandexBot
+Allow: /
+Disallow: /private/
+
+# Google AdsBot
+User-agent: AdsBot-Google
+Allow: /
+
+# Bing
+User-agent: bingbot
+Allow: /
+Disallow: /private/
